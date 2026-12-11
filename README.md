@@ -6,8 +6,6 @@
 
 **Minecraft Java 26.4** • **Pack Format 104** • **100% Vanilla (No Mods Required)** • **MIT License**
 
-### [⬇️ DOWNLOAD LATEST RELEASE (`3D-Christmas-Wreath-Door-26.4.zip`)](../../releases/latest)
-
 **Language / Язык:** [🇺🇸 English](#-english-documentation) | [🇷🇺 Русский](#-документация-на-русском-языке)
 
 </div>
@@ -15,6 +13,10 @@
 ---
 
 ## 🇺🇸 English Documentation
+
+### [⬇️ DOWNLOAD LATEST RELEASE (`3D-Christmas-Wreath-Door-26.4.zip`)](../../releases/latest)
+
+> **What this pack does:** Adds a detailed, voxel-accurate 3D Christmas wreath to both sides of **Spruce Doors** in **Minecraft Java 26.4** while keeping the original door texture 100% untouched.
 
 ### 🌟 Why Choose This Resource Pack?
 Most holiday resource packs either flatten decorations into 2D pixels or completely overwrite your favorite door textures. **ChristmasWreathDoor** is engineered from scratch to bring true voxel depth to your builds while keeping 100% compatibility with vanilla textures and other resource packs.
@@ -79,7 +81,25 @@ Every wreath on the upper half of a **Spruce Door** is built with multi-layered 
 ---
 ---
 
+<div align="center">
+
+# 🎄 ChristmasWreathDoor — 3D Ресурспак [Minecraft 26.4]
+
+**Авторский воксельный 3D-венок на Еловые двери для Minecraft Java Edition 26.4**
+
+**Minecraft Java 26.4** • **Pack Format 104** • **100% Ванилла (без модов)** • **Лицензия MIT**
+
+**Language / Язык:** [🇺🇸 English](#-english-documentation) | [🇷🇺 Русский](#-документация-на-русском-языке)
+
+</div>
+
+---
+
 ## 🇷🇺 Документация на русском языке
+
+### [⬇️ СКАЧАТЬ ПОСЛЕДНЮЮ ВЕРСИЮ (`3D-Christmas-Wreath-Door-26.4.zip`)](../../releases/latest)
+
+> **Что делает этот ресурспак:** добавляет объёмный воксельный **3D-венок** на верхнюю створку **еловой двери** в **Minecraft Java 26.4** (с улицы и изнутри дома), не меняя стандартную текстуру самой двери.
 
 ### 🌟 Почему стоит скачать именно этот ресурспак?
 Большинство новогодних текстурпаков либо рисуют плоские 2D-украшения, либо полностью заменяют стандартную текстуру двери, из-за чего она перестаёт сочетаться с остальным домом. **ChristmasWreathDoor** создан с нуля: он добавляет полноценную **воксельную 3D-модель рождественского венка** поверх еловой двери, сохраняя её оригинальную текстуру и поддерживая любые другие ресурспаки.
@@ -108,7 +128,7 @@ Every wreath on the upper half of a **Spruce Door** is built with multi-layered 
 ---
 
 ### 📦 Пошаговая инструкция по установке
-1. Нажмите на ссылку **[Download Latest Release](../../releases/latest)** в самом верху страницы и скачайте файл **`3D-Christmas-Wreath-Door-26.4.zip`**.
+1. Нажмите на ссылку **[СКАЧАТЬ ПОСЛЕДНЮЮ ВЕРСИЮ](../../releases/latest)** выше и скачайте файл **`3D-Christmas-Wreath-Door-26.4.zip`**.
 2. Запустите **Minecraft Java Edition 26.4**.
 3. Зайдите в **Настройки → Наборы ресурсов → Открыть папку с наборами**.
 4. Перетащите скачанный `.zip` архив в открывшуюся папку `resourcepacks` (**распаковывать архив НЕ нужно**).
@@ -143,9 +163,4 @@ Every wreath on the upper half of a **Spruce Door** is built with multi-layered 
 
 ---
 
-<div align="center">
-
 Made with ❤️ for the Minecraft Community by **Valera-Pomidorov**
-
-</div>
-
